@@ -14,7 +14,7 @@ A real-time collaborative code editor built with React, Monaco Editor, Yjs, Hocu
 
 ## Local Setup
 1. Clone the repository.
-2. Install dependencies: `npm install` (in root, server, and client folders).
+2. Install dependencies: `npm install` in the **server** and **client** folders only (do **not** install dependencies in the repo root — the server must resolve `yjs`/`@hocuspocus` from a single dependency tree in `server/node_modules`, or live collaboration breaks).
 3. Set environment variables using the provided `.env.example` templates in `server/` and `client/`.
 4. Start the backend: `cd server && npm start`.
 5. Start the frontend: `cd client && npm run dev`.

@@ -14,5 +14,31 @@
     scrollbar-width: thin;
     scrollbar-color: #27272a #09090b;
   }
-}
 
+  .yRemoteSelection {
+    background-color: rgb(59 130 246 / 0.28);
+  }
+
+  .yRemoteSelectionHead {
+    position: absolute;
+    border-left: 2px solid;
+    height: 1.2em;
+    z-index: 100;
+  }
+
+  .yRemoteNameTag {
+    display: inline-block;
+    position: relative;
+    z-index: 120;
+    color: #09090b !important;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1.2;
+    padding: 1px 6px;
+    margin-left: 3px;
+    border-radius: 3px;
+    white-space: nowrap;
+    vertical-align: middle;
+    pointer-events: none;
+  }
+}
